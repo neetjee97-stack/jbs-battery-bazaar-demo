@@ -14,3 +14,9 @@ This is a Flutter demo source project with sample products, category browsing, s
 - Product catalogue and prices are sample data.
 - OTP login, payment processing, order fulfilment, live inventory, and real admin/dealer access are not connected.
 - The order screen is a local preview, not a real order service.
+git --version
+git init -b main
+git add .
+git commit -m "Initial JBS Battery Bazaar demo"
+git remote add origin https://github.com/YOUR_USERNAME/jbs-battery-bazaar-demo.git
+git push -u origin main
